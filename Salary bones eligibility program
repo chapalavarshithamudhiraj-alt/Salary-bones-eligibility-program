@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main() {
+    int years;
+    printf("Enter years of service: ");
+    scanf("%d", &years);
+
+    if (years >= 5)
+        printf("Bonus eligible");
+    else
+        printf("Not eligible for bonus");
+    return 0;
+}
